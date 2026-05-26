@@ -9,6 +9,18 @@
   Je construis des applications web, mobiles et des pipelines CI/CD fiables.
 </p>
 
+<p align="center">
+  <a href="https://davidfabkj12.github.io/Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/david-fabrizi-99b759353" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:davidfabrizi.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
 ---
 
 ## 🛠️ Stack technique
@@ -33,23 +45,6 @@
 ### Mobile
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=davidfabkj12&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidfabkj12&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
-## 📌 Projet en cours
-
-| Projet | Description | Stack |
-|---|---|---|
-| [Archivage et Suivi de Courriers](https://github.com/davidfabkj12/Archivage-et-suivi-decourriers) | Plateforme multi-services pour la gestion des courriers d'associations | Django · SQL Server · Docker |
 
 ---
 
