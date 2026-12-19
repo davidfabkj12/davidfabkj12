@@ -1,53 +1,29 @@
-<h1 align="center">Bonjour, je suis David 👋</h1>
+![David Mpungu Fabrizi, développeur logiciel à Lubumbashi, RD Congo](assets/orbite.gif)
 
-<p align="center">
-  <b>Ingénieur Logiciel · Full Stack · DevOps · Mobile</b>
-</p>
+Je m’appelle David. Je développe des applications Android en Kotlin et des applications web avec Django. J’ai étudié le génie logiciel à l’Université Nouveaux Horizons, à Lubumbashi.
 
-<p align="center">
-  Passionné par la conception de systèmes robustes, du frontend à l'infrastructure.<br/>
-  Je construis des applications web, mobiles et des pipelines CI/CD fiables.
-</p>
+## Lushisure
 
-<p align="center">
-  <a href="https://davidfabkj12.github.io/Portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/david-fabrizi-99b759353" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:davidfabrizi.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+Pour mon travail de fin de cycle, j’ai développé une application qui permet de demander de l’aide à Lubumbashi. J’ai dû tenir compte des coupures de réseau, surtout au moment d’envoyer un SOS.
 
----
+Si la connexion se coupe, le téléphone garde l’alerte en mémoire et réessaie dès que le réseau revient. Si c’est le GPS qui tarde, l’application envoie la dernière position connue. On peut ensuite suivre le déplacement du secouriste sur la carte.
 
-## 🛠️ Stack technique
+[Voir le projet](https://github.com/davidfabkj12/Memoire) · [Côté citoyen](https://github.com/davidfabkj12/citoyenne) · [Côté secouriste](https://github.com/davidfabkj12/secouriste)
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+## Le suivi du courrier
 
-### Backend & API
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<img align="right" width="152" src="assets/modules.gif" alt="Trois modules en rotation">
 
-### Bases de données
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+Pendant mon stage au Gouvernorat du Haut-Katanga, j’ai commencé par étudier le parcours d’un courrier au secrétariat. J’ai ensuite développé une application qui attribue un numéro à chaque courrier et permet aux agents de retrouver un dossier pour voir où en est son traitement.
 
-### DevOps & Infrastructure
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+J’ai utilisé Django et htmx pour l’application, avec des procédures stockées dans SQL Server.
 
-### Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+Sur GitHub, je partage aussi [un projet de suivi du courrier destiné aux associations](https://github.com/davidfabkj12/Archivage-et-suivi-decourriers).
 
----
+<br clear="right">
 
-<p align="center">
-  <i>"Un bon logiciel, c'est celui qui résout le vrai problème."</i>
-</p>
+## Un robot avec un vieux téléphone
+
+J’ai réutilisé un smartphone Android pour piloter un robot. Le téléphone sert de caméra et fait les calculs. Il envoie les commandes par Bluetooth à une carte Arduino qui pilote les moteurs.
+
+[Portfolio](https://davidfabkj12.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/david-fabrizi-99b759353) · [E-mail](mailto:davidfabrizi.dev@gmail.com) · [Mes autres dépôts](https://github.com/davidfabkj12?tab=repositories)
