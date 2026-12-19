@@ -1,6 +1,6 @@
-![David Mpungu Fabrizi, développeur logiciel web et mobile](assets/orbite.gif)
+![David Mpungu Fabrizi, développeur logiciel web et mobile](assets/terminal.gif)
 
-Je développe des applications web et mobiles. Je conçois les interfaces et les API, je structure les bases de données et j’automatise les déploiements.
+Je développe des applications web et mobiles. Je conçois les API, je structure les bases de données et j’automatise les déploiements.
 
 [Portfolio](https://davidfabkj12.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/david-fabrizi-99b759353) · [E-mail](mailto:davidfabrizi.dev@gmail.com) · [Mes autres dépôts](https://github.com/davidfabkj12?tab=repositories)
 
@@ -19,14 +19,18 @@ Je développe des applications web et mobiles. Je conçois les interfaces et les
 
 <img align="right" width="145" src="assets/modules.gif" alt="Trois modules en rotation">
 
-**[Lushisure](https://github.com/davidfabkj12/Memoire)**
+**[Alerte Géo · Lushisure](https://davidfabkj12.github.io/Portfolio/#faq)**
 
 Une application Android pour envoyer un SOS géolocalisé. En cas de coupure du réseau, le téléphone garde l’alerte et la transmet dès que la connexion revient.
 
-[Application citoyenne](https://github.com/davidfabkj12/citoyenne) · [Application secouriste](https://github.com/davidfabkj12/secouriste)
+Kotlin · MQTT · PostgreSQL · PostGIS
 
 **[Suivi du courrier](https://github.com/davidfabkj12/Archivage-et-suivi-decourriers)**
 
 Une application web qui permet aux associations de retrouver un courrier, de suivre son traitement et de recevoir des notifications par e-mail ou SMS.
 
 <br clear="right">
+
+**[Reconnaissance d’objets](https://github.com/davidfabkj12/vision)**
+
+Le programme repère les objets filmés par une caméra et suit leurs déplacements en temps réel.
